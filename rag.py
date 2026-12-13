@@ -84,7 +84,7 @@ def initialize_component():
         
         
 # Process Uplaoded Documents
-def process_documents():
+def process_documents(file_paths):
     """
     Loads PDF,DOCX and TXT files,
     splits them into chunks and stores them in ChromaDB.
